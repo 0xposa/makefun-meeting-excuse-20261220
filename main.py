@@ -5,8 +5,8 @@ Writes one excuse line to entry.txt in the output directory
 """
 
 LINE = (
-    "Sorry I missed it—my calendar reminded me so aggressively I hid "
-    "from my laptop until it gave up."
+    "Sorry I missed it — I joined the call, saw my own face in the "
+    "corner, and assumed someone that tired couldn't be me."
 )
 
 
